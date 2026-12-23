@@ -31,7 +31,7 @@
 | 회차 | 내용 | 영상 |
 | --- | --- | --- |
 | Day 1 | 1인칭 골목 + 손바닥 2장 + 술 취한 아저씨(술병) 단타 패링 | <https://youtube.com/shorts/-heUAJTcvxk> |
-| Day 2 | 노가다 아저씨 & 벽돌 홀드 패링 — 술병은 탭!, 벽돌은 꾹! |  |
+| Day 2 | 노가다 아저씨 & 벽돌 홀드 패링 — 술병은 탭!, 벽돌은 꾹! | <https://youtube.com/shorts/7hFTYrjNRro> |
 
 ## 📅 진행 현황
 
