@@ -54,7 +54,7 @@
 | Day 1 | 1인칭 골목 + 손바닥 2장 + 술 취한 아저씨(술병) 단타 패링 | <https://youtube.com/shorts/-heUAJTcvxk> |
 | Day 2 | 노가다 아저씨 & 벽돌 홀드 패링 — 술병은 탭!, 벽돌은 꾹! | <https://youtube.com/shorts/7hFTYrjNRro> |
 | Day 3 | 평범한 여자 & 칼 — 칼은 빠른 탭! 유리창 깨지면 연타로 빼낸다! | <https://youtube.com/shorts/KBAH3jkioMc> |
-| Day 4 | 뚱뚱보 장군 & 미사일 — 반사 패링! 랜덤 4종·가속·최고 점수 | <!-- DAY4_SHORTS_LINK --> |
+| Day 4 | 뚱뚱보 장군 & 미사일 — 반사 패링! 랜덤 4종·가속·최고 점수 | <https://youtube.com/shorts/5xeFfVxxHfQ> |
 
 ## 📅 진행 현황
 
