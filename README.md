@@ -4,13 +4,30 @@
 
 ## ▶ 바로 플레이
 
-- **Day 4 (최신)**: <https://thejmh.github.io/haryu-life/day4.html>
+- **Day 5 · FINAL (최신)**: <https://thejmh.github.io/haryu-life/day5.html>
+- **Day 4**: <https://thejmh.github.io/haryu-life/day4.html>
 - **Day 3**: <https://thejmh.github.io/haryu-life/day3.html>
 - **Day 2**: <https://thejmh.github.io/haryu-life/day2.html>
 - **Day 1**: <https://thejmh.github.io/haryu-life/day1.html>
 - **랜딩 페이지**: <https://thejmh.github.io/haryu-life/>
-- **HTML 파일 다운로드** (Day 4): <https://raw.githubusercontent.com/thejmh/haryu-life/main/day4.html>
-  (받은 `day4.html` 파일을 PC·모바일 브라우저로 열면 바로 실행됩니다.)
+- **HTML 파일 다운로드** (Day 5 · FINAL): <https://raw.githubusercontent.com/thejmh/haryu-life/main/day5.html>
+  (받은 `day5.html` 파일을 PC·모바일 브라우저로 열면 바로 실행됩니다.)
+
+### 조작법 (Day 5 · FINAL)
+- **타이틀 화면**: 열면 《하류인생》 FINAL 타이틀(`DAY 5 · FINAL` 배지 + 4종 패링 1줄 아이콘/키 가이드 + 큰 `START` 버튼)이 뜹니다. `START`·`Space`·`Enter`·터치로 시작, **1초 동안 입력이 없으면 AUTO DEMO**가 자동 시작됩니다. `day5.html?demo=1` 로 열면 바로 자동 데모.
+- **PC**: `Space` / `Enter` / 방향키(`← ↑ ↓ →`, `↑↓`=양손, `←→`=한손) · **모바일**: 화면 터치·클릭(누르고 있기 지원). 4종이 **랜덤**으로 날아옵니다.
+  - **술병 = 단타(탭!)**: 남은 시간 0.26초 이하일 때 한 번 톡! — “짝!”(저음 텁텁한 아저씨 어택)
+  - **벽돌 = 홀드(꾹!)**: 꾹 눌러 게이지를 0.22~0.35초 충전하면 묵직하게 패링 — “콰앙!”(노가다 굵은 드럼 히트·벽돌 파편)
+  - **칼 = 빠른 단타(빠른 탭!)**: 판정 0.16초로 더 좁고 칼이 더 빠르게 날아옵니다 — 날카로운 “챙!”(샤잉, 점수 15×콤보)
+  - **미사일 = 반사 패링(반사 탭!)**: 남은 시간 0.20초 안에 누르면 “반사!” 버스트와 함께 미사일이 되돌아가 “쾅!” 폭발 — 점수 30×콤보(최고), 장군은 1kHz `[삐]` 비프 2연타
+- **패링 등급 `PERFECT!` / `GOOD!`**: **타이밍 링이 뜨는 순간** 누르면 `PERFECT!`(황금 별 버스트 + 미세 히트스톱 + 황금 스파크 + 등급 차임), 늦게 누르면 `GOOD!`. 판정 순간 손바닥 쪽에 등급 말풍선이 뜹니다 — “완전 인싸 손바닥!” · “이걸 막네?!” · “오늘도 살았다...”.
+- **콤보 5·10 마일스톤**: 콤보 5/10에 도달하면 피치업 아르페지오 + 환호 비프와 함께 `COMBO x5! 미친 콤보!` · `COMBO x10! 전설의 손바닥!` 배너.
+- **레벨 가속**: 2회차마다 `SPEED UP!` — `LV.1 → LV.2 → LV.N`, 비행 시간이 레벨당 0.06초씩 짧아집니다(바닥 비율 67%).
+- **콤보 · 최고 점수**: HUD에 패링 · 콤보 · 점수 · BEST · MAX. 최고 점수·최고 콤보는 브라우저 `localStorage`(키 `haryu_day5_best_v1`, Day 4 키 `haryu_day4_best_v1`에서 자동 이어받기)에 저장되고, 이전 기록을 넘으면 금빛 링과 함께 `NEW RECORD!` 배너가 터집니다.
+- **FINAL CLEAR 결과 카드**: 하트를 다 잃으면 결과 카드가 뜹니다. 최고 기록을 갱신한 판이면 `FINAL CLEAR! · 최고 기록!`, 아니면 `GAME OVER` — 패링 등급 분포(PERFECT/GOOD) · 최고 콤보 · 점수/BEST/MAX · `다시 하기`(`R` 키).
+- **유리창 깨짐 + 연타 빼내기**: 놓치면 “빡!” 하트 1 감소와 함께 1인칭 유리창에 방사형 균열이 퍼지고 맞은 물체가 화면에 박힙니다. 화면이 멈춘 동안 **Space·터치 연타**로 물체를 뽑아내세요 — 술병 3번 · 벽돌 5번 · 칼 6번 · 미사일 7번. 다 뽑으면 “쨍!” 하고 유리 파편과 함께 재개됩니다.
+- 하트 3개, 가만히 두면 **AUTO DEMO** 자동 시연. 키·터치 입력 시 `MANUAL MODE`, 5초 무입력 시 데모 복귀.
+- Web Audio 효과음 내장(짝!·콰앙!·챙!·반사!·쾅!·[삐] 비프·PERFECT! 차임·GOOD! 확인음·COMBO 마일스톤·START 비프·FINAL CLEAR 팡파레·NEW RECORD!·SPEED UP!·유리 쨍!·연타 뽑기 틱·팝·게임오버), `M` 키 또는 스피커 버튼으로 음소거.
 
 ### 조작법 (Day 4)
 - **PC**: `Space` / `Enter` / 방향키(`← ↑ ↓ →`, `↑↓`=양손, `←→`=한손) · **모바일**: 화면 터치·클릭(누르고 있기 지원)
@@ -55,6 +72,7 @@
 | Day 2 | 노가다 아저씨 & 벽돌 홀드 패링 — 술병은 탭!, 벽돌은 꾹! | <https://youtube.com/shorts/7hFTYrjNRro> |
 | Day 3 | 평범한 여자 & 칼 — 칼은 빠른 탭! 유리창 깨지면 연타로 빼낸다! | <https://youtube.com/shorts/KBAH3jkioMc> |
 | Day 4 | 뚱뚱보 장군 & 미사일 — 반사 패링! 랜덤 4종·가속·최고 점수 | <https://youtube.com/shorts/5xeFfVxxHfQ> |
+| Day 5 · FINAL | PERFECT! 패링 등급 & [삐] B급 효과음, 콤보 마일스톤·FINAL CLEAR — 최종 완성편 | (쇼츠 링크 반영 예정) |
 
 ## 📅 진행 현황
 
@@ -64,19 +82,22 @@
 | Day 2 | 노가다 아저씨(벽돌) 추가, 단타 `탭!` vs 홀드 `꾹!`(게이지 링·0.22~0.35초), “콰앙!” 히트스톱·벽돌 파편, 실패 리액션, AUTO DEMO | [`day2.html`](day2.html) |
 | Day 3 | 평범한 여자(칼) 추가, 3종 패링(칼=빠른 탭! 0.16초·“챙!”), 1인칭 유리창 깨짐·물체 박힘 → 연타로 빼내기(술병 3·벽돌 5·칼 6·“쨍!”), AUTO DEMO | [`day3.html`](day3.html) |
 | Day 4 | 뚱뚱보 장군(미사일) 추가, **반사 패링**(`반사 탭!` 0.20초·불꽃 반사·“쾅!”·30×콤보), 4종 랜덤 스폰, 2회차마다 `SPEED UP!` 레벨 가속, 콤보·최고 점수 `localStorage` 저장 + `NEW RECORD!`, 유리창 연타 빼내기(미사일 7), AUTO DEMO | [`day4.html`](day4.html) |
+| Day 5 · FINAL | **최종 완성편** — 《하류인생》 FINAL 타이틀 화면(`START`·1초 뒤 AUTO DEMO), **`PERFECT!` / `GOOD!` 패링 등급** 판정 + 등급 말풍선, **콤보 5·10 마일스톤**(`COMBO x5! 미친 콤보!`·`COMBO x10! 전설의 손바닥!`), 캐릭터별 B급 시그니처 효과음([삐] 비프 2연타 등), **FINAL CLEAR 결과 카드**(등급 분포·최고 콤보·BEST·MAX·다시 하기), `localStorage` `haryu_day5_best_v1`(Day 4 기록 자동 이어받기), 4종 패링·레벨 가속·유리창 연타 빼내기 계승 | [`day5.html`](day5.html) |
 
 ## 📁 구성
 
 ```
-index.html          # day4.html로 리다이렉트
+index.html          # day5.html로 리다이렉트
 day1.html           # Day 1 게임 (단일 HTML, 포스터 이미지 base64 내장)
 day2.html           # Day 2 게임 (단일 HTML, 포스터 이미지 base64 내장 — 외부 의존성 없음)
 day3.html           # Day 3 게임 (단일 HTML, 포스터 이미지 base64 내장 — 외부 의존성 없음)
 day4.html           # Day 4 게임 (단일 HTML, 포스터 이미지 base64 내장 — 외부 의존성 없음)
+day5.html           # Day 5 · FINAL 게임 (단일 HTML, 포스터 이미지 base64 내장 — 외부 의존성 없음)
 assets/cover.jpg    # Day 1 세로형 커버
 assets/cover-day2.jpg # Day 2 세로형 커버 (OG 이미지용)
 assets/cover-day3.jpg # Day 3 세로형 커버 (OG 이미지용)
 assets/cover-day4.jpg # Day 4 세로형 커버 (OG 이미지용)
+assets/cover-day5.jpg # Day 5 · FINAL 세로형 커버 (OG 이미지용)
 assets/poster.jpg   # 포스터 이미지 (원본)
 README.md
 ```
