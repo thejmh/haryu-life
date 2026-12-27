@@ -72,7 +72,7 @@
 | Day 2 | 노가다 아저씨 & 벽돌 홀드 패링 — 술병은 탭!, 벽돌은 꾹! | <https://youtube.com/shorts/7hFTYrjNRro> |
 | Day 3 | 평범한 여자 & 칼 — 칼은 빠른 탭! 유리창 깨지면 연타로 빼낸다! | <https://youtube.com/shorts/KBAH3jkioMc> |
 | Day 4 | 뚱뚱보 장군 & 미사일 — 반사 패링! 랜덤 4종·가속·최고 점수 | <https://youtube.com/shorts/5xeFfVxxHfQ> |
-| Day 5 · FINAL | PERFECT! 패링 등급 & [삐] B급 효과음, 콤보 마일스톤·FINAL CLEAR — 최종 완성편 | (쇼츠 링크 반영 예정) |
+| Day 5 · FINAL | PERFECT! 패링 등급 & [삐] B급 효과음, 콤보 마일스톤·FINAL CLEAR — 최종 완성편 | <https://youtube.com/shorts/CUHnaQ-giyU> |
 
 ## 📅 진행 현황
 
